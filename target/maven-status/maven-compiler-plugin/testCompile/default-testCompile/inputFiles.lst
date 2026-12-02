@@ -1,0 +1,6 @@
+/home/heder/leve-o-mar-backend/src/test/java/br/com/leveomar/AdminManagementIntegrationTest.java
+/home/heder/leve-o-mar-backend/src/test/java/br/com/leveomar/AuthAndSecurityIntegrationTest.java
+/home/heder/leve-o-mar-backend/src/test/java/br/com/leveomar/BaseIntegrationTest.java
+/home/heder/leve-o-mar-backend/src/test/java/br/com/leveomar/CatalogAndBeachIntegrationTest.java
+/home/heder/leve-o-mar-backend/src/test/java/br/com/leveomar/OrderAndCheckoutIntegrationTest.java
+/home/heder/leve-o-mar-backend/src/test/java/br/com/leveomar/ReviewAndWishlistIntegrationTest.java

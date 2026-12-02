@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5435/leve_o_mar_test
+    username: ${DB_USER:leveomar}
+    password: ${DB_PASSWORD:leveomar_dev_2026}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+    clean-disabled: false
+
+app:
+  upload:
+    dir: target/test-uploads

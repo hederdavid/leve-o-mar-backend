@@ -1,0 +1,7 @@
+br/com/leveomar/ReviewAndWishlistIntegrationTest.class
+br/com/leveomar/AuthAndSecurityIntegrationTest.class
+br/com/leveomar/CatalogAndBeachIntegrationTest.class
+br/com/leveomar/OrderAndCheckoutIntegrationTest.class
+br/com/leveomar/AdminManagementIntegrationTest.class
+br/com/leveomar/BaseIntegrationTest$LoginPayload.class
+br/com/leveomar/BaseIntegrationTest.class
