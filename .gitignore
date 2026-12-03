@@ -1,0 +1,7 @@
+target/
+uploads/
+.env
+.env.local
+.idea/
+*.iml
+.DS_Store
